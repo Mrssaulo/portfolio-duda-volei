@@ -1,0 +1,4 @@
+{
+  "buildCommand": "echo 'Site estático, nenhum build necessário.'",
+  "outputDirectory": "."
+}
