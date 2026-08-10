@@ -448,49 +448,39 @@ ul {
     font-size: 0.95rem;
 }
 
-/* --- Parallax Section --- */
-.parallax-section {
-    position: relative;
-    height: 60vh;
-    min-height: 400px;
-    background: url('maria-action.jpg') center center/cover no-repeat;
-    background-attachment: fixed;
-    display: flex;
+/* --- Action Gallery Section --- */
+.action-gallery {
+    padding: 6rem 0;
+    background: #000;
+    border-top: 1px solid var(--border-color);
+}
+
+.action-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
     align-items: center;
-    justify-content: center;
-    text-align: center;
-    color: #fff;
-    padding: 0 2rem;
 }
 
-.parallax-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.6);
-    z-index: 1;
-}
-
-.parallax-content {
-    position: relative;
-    z-index: 2;
-    max-width: 800px;
-}
-
-.parallax-content h2 {
+.action-text h2 {
     font-size: 3rem;
     font-weight: 900;
     margin-bottom: 1rem;
     color: var(--color-primary);
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
     font-style: italic;
+    line-height: 1.2;
 }
 
-.parallax-content p {
-    font-size: 1.5rem;
-    font-weight: 300;
+.action-text p {
+    font-size: 1.2rem;
+    color: var(--color-text-muted);
+}
+
+.action-image img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(255, 102, 0, 0.15);
+    border: 1px solid var(--border-color);
 }
 
 /* --- Footer --- */
@@ -561,6 +551,9 @@ ul {
 }
 
 @media (max-width: 768px) {
+    .action-grid {
+        grid-template-columns: 1fr;
+    }
     .nav ul {
         display: none;
     }
